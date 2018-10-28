@@ -3,7 +3,7 @@
 
 Example
 ```xml
-<INSTANCE dmrole="ds:dataset.Dataset.dataID" dmtype="ds:dataset.DataID">
+<INSTANCE dmrole="ds:dataset.Dataset.dataID" dmtype="ds:dataset.DataID" ID="_ds_">
     <VALUE dmrole="ds:dataset.DataID.title" value="Gaia TS Mapping Test" />
     <VALUE dmrole="ds:dataset.DataID.datasetID" value="ivoa://gaia/ts/12345" />
     <VALUE dmrole="ds:dataset.DataID.creatorDID" value="ivoa://esa/gaia/" />
@@ -17,7 +17,13 @@ Example
     </INSTANCE>
 </INSTANCE>
 ```
+```xml
+<INSTANCE dmrole="cube:DataProduct.dataset" ref="_ds_" />
+```
 
+```xml
+<INSTANCE dmrole="cube:DataProduct.dataset" tableref="globals" />
+```
 ## `<VALUE>`
 
 ## `<ARRAY>`
