@@ -7,7 +7,7 @@ Mapping for an object.
 * Values can be  `<VALUE>`, `<INSTANCE>` or `<COMPOSITION/ARRAY>`
   * Must have a dmrole
   * Should he a dmtype
-  * Can gave an ID
+  * Can have an ID
   
 Example
 ```xml
