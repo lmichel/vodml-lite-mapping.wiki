@@ -1,2 +1,5 @@
 Welcome to the vodml-lite-mapping wiki!
-section 1 [aa](bbb)
+
+* [Syntax guidelines](guidelines)
+* [Generating a mapping block](mapping-factory)
+* [Reading the mapping block](mapping-reading) 
