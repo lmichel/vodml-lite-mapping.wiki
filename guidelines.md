@@ -25,12 +25,13 @@ Example
     </INSTANCE>
 </INSTANCE>
 ```
-An instance can be a reference of another instance. In this case, it is empty and have a `ref` or a `tableref` attribute.
-* If the instance has a `ref`, the parser will look for an instance having tke `ID` matching the reference. The parser has to check the the target instance has the same role (not implemented yet)
+An instance can refer to another instance. In this case, it is empty and it has a `ref` or a `tableref` attribute.
+* If the instance has a `ref` attribute, the parser will look for the instance having an `ID` matching the reference. The parser has to check the the target instance has the same role (this cross checking is not implemented yet)
 ```xml
 <INSTANCE dmrole="cube:DataProduct.dataset" ref="_ds_" />
 ```
-
+* If the instance has a `tableref` attribute, the parser will look for the instance of the target table having he same role (not implemented yet)
+* globals is a reserved name for instance being in the `<GLOBALS>` block.
 ```xml
 <INSTANCE dmrole="cube:DataProduct.dataset" tableref="globals" />
 ```
