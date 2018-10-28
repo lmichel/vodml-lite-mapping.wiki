@@ -31,7 +31,7 @@ An instance can refer to another instance. In this case, it is empty and it has 
 <INSTANCE dmrole="cube:DataProduct.dataset" ref="_ds_" />
 ```
 * If the instance has a `tableref` attribute, the parser will look for the instance of the target table having he same role (not implemented yet)
-* globals is a reserved name for instance being in the `<GLOBALS>` block.
+* `globals` is a name reserved for instances being in the `<GLOBALS>` block.
 ```xml
 <INSTANCE dmrole="cube:DataProduct.dataset" tableref="globals" />
 ```
