@@ -1,6 +1,14 @@
 
-## `<INSTANCE>`
+## Mapping Element `<INSTANCE>`
 
+Mapping for an object. 
+* `<INSTANCE>` is a set of key/value pairs. 
+* Keys are the roles of the components
+* Values can be  `<VALUE>`, `<INSTANCE>` or `<COMPOSITION/ARRAY>`
+  * Must have a dmrole
+  * Should he a dmtype
+  * Can gave an ID
+  
 Example
 ```xml
 <INSTANCE dmrole="ds:dataset.Dataset.dataID" dmtype="ds:dataset.DataID" ID="_ds_">
@@ -17,6 +25,8 @@ Example
     </INSTANCE>
 </INSTANCE>
 ```
+An instance can be a reference of another instance. In this case, it is empty and have a `ref` or a `tableref` attribute.
+* If the instance has a `ref`, the parser will look for an instance having tke `ID` matching the reference. The parser has to check the the target instance has the same role (not implemented yet)
 ```xml
 <INSTANCE dmrole="cube:DataProduct.dataset" ref="_ds_" />
 ```
