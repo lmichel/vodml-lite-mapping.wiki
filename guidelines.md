@@ -82,13 +82,23 @@ This element indicates that the VOTable contains a set on instances of the root 
 * Must have one single `INSTANCE` as child. 
   * This INSTANCE must have a `dmrole` equals to`root`  
   * This INSTANCE must have a `dmtype` equals to the model name.
-* It must have have a `groupby` attribute which value indicates the column ID or name that must be used to group data.
+* It must have a `groupby` attribute which value indicates the column ID or name that must be used to group data.
  
 ```xml
 <SET dmrole="root" groupby="sourceid">
-    <SET dmrole="root" dmtype="ts:TimeSeries">
+    <INSTANCE dmrole="root" dmtype="ts:TimeSeries">
     ...
+    </INSTANCE>
+</SET>
 ```
 ## `<FILTER>`
+This element indicates a way to filter the table content
+* It must be child of the `INSTANCE` inside an `ARRAY`. (TODO: The natural location is as immediate child of `ARRAY`)
+* It must have a `key` attribute which value indicates the column used to filter.
+* It must have a `value` attribute giving the valid values for the key column.
+
+In theory we could have multiple `FILTER`, but this feature has not been investigated yet
 
 ## `<FOREIGNKEY>`
+The foreign key allows to join `ARRAY`s from different tables.
+It is not implemented yet
