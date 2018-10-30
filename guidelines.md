@@ -75,7 +75,7 @@ Element indicating a set of elements. All the elements contained in a `COMPOSITI
 ```xml
 <COMPOSITION dmrole="data">
 ```
-## `<SET>`
+## Mapping Element `<SET>`
 This element indicates that the VOTable contains a set on instances of the root model.
 * It must be the unique child of the root `TEMPLATES`
 * Must contain one `dmrole` equals to`root`.
@@ -91,14 +91,20 @@ This element indicates that the VOTable contains a set on instances of the root 
     </INSTANCE>
 </SET>
 ```
-## `<FILTER>`
+## Mapping Element `<FILTER>`
 This element indicates a way to filter the table content
 * It must be child of the `INSTANCE` inside an `ARRAY`. (TODO: The natural location is as immediate child of `ARRAY`)
 * It must have a `key` attribute which value indicates the column used to filter.
 * It must have a `value` attribute giving the valid values for the key column.
 
-In theory we could have multiple `FILTER`, but this feature has not been investigated yet
+```xml
+<INSTANCE dmrole="cube:NDPoint.observable" dmtype="cube:Observable">
+    <FILTER key="band" value="G" />
+    ....
+</INSTANCE>
+```
+In theory we could have multiple `FILTER`s, but this feature has not been investigated yet
 
-## `<FOREIGNKEY>`
+## Mapping Element `<FOREIGNKEY>`
 The foreign key allows to join `ARRAY`s from different tables.
 It is not implemented yet
