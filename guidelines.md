@@ -1,3 +1,4 @@
+Most of XML snippets reported here are extract from the Gaia [sample](https://github.com/lmichel/vodml-lite-mapping/blob/master/src/test/java/test/xml/annot_tsmodel_filter.xml)
 
 ## Mapping Element `<INSTANCE>`
 
@@ -60,12 +61,34 @@ Value set with `today` if there no field nor param having `ID=time`
 <VALUE dmrole="coords:domain.time.JD.date" ref="time" value="today"/>
 ``` 
 
-## `<ARRAY>`
+## Mapping Element `<ARRAY>`
+Element indicating that one instance of the inner class must be generated per table row
+* Must contain one `dmrole` which is the composition name in the model.
+* Must have one single `INTANCE` as child 
+```xml
+<ARRAY dmrole="observable">
+```
+## Mapping Element `<COMPOSITION>`
+Element indicating a set of elements. All the elements contained in a `COMPOSITION` are explicitly mapped inside  
+* Must contain one `dmrole` which is the composition name in the model.
 
-## `<COMPOSITION>`
-
+```xml
+<COMPOSITION dmrole="data">
+```
 ## `<SET>`
-
+This element indicates that the VOTable contains a set on instances of the root model.
+* It must be the unique child of the root `TEMPLATES`
+* Must contain one `dmrole` equals to`root`.
+* Must have one single `INSTANCE` as child. 
+  * This INSTANCE must have a `dmrole` equals to`root`  
+  * This INSTANCE must have a `dmtype` equals to the model name.
+* It must have have a `groupby` attribute which value indicates the column ID or name that must be used to group data.
+ 
+```xml
+<SET dmrole="root" groupby="sourceid">
+    <SET dmrole="root" dmtype="ts:TimeSeries">
+    ...
+```
 ## `<FILTER>`
 
 ## `<FOREIGNKEY>`
