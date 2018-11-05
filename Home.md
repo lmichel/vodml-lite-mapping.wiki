@@ -4,7 +4,7 @@ This alternative mapping syntax keeps the same basics as the current proposal:
 * The mapping is located in a  &lt;VODML&gt; block, child of &lt;VOTABLE&gt;.
 * The mapping elements are arranged in a way denoting the model structure.
 * The  &lt;VODML&gt; block starts with a list of implemented models.
-* There is one  &lt;TEMPLATES&gt; per mapped &lt;ABLE&gt;.
+* There is one  &lt;TEMPLATES&gt; per mapped &lt;TABLE&gt;. `<TABLE>`
 * There is one   &lt;GLOBALS&gt; block containing data shared by the whole mapping.
 
 There are however significant differences:
