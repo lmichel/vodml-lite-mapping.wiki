@@ -13,6 +13,6 @@ There are however significant differences:
 * Processing this alternate syntax require for the client to apply rules not states in the VOTable itself.
 
 ## Table of Content
-* [Syntax guidelines](guidelines)
+* [Syntax guidelines](Syntax)
 * [Generating a mapping block](mapping-factory)
 * [Reading the mapping block](mapping-reading) 
