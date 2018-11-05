@@ -1,7 +1,7 @@
 ## The vodml-lite-mapping vs the current proposal
 
 This alternative mapping syntax keeps the same basics as the current proposal:
-* The mapping is located in a <VODML> block, child of <VOTABLE>.
+* The mapping is located in a <VODML> block, child of VOTABLE].
 * The mapping elements are arranged in a way denoting the model structure.
 * The <VODML> block starts with a list of implemented models.
 * There is one <TEMPLATES> per mapped <TABLE>.
